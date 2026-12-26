@@ -1,4 +1,4 @@
-Lesson Workspace is built with the work of others. These are their licences.
+JoinDeck is built with the work of others. These are their licences.
 
 Node.js v22.17.0
 Copyright Node.js contributors. All rights reserved. MIT licence. The full text, with the parts Node.js is made of, is at https://github.com/nodejs/node/blob/v22.17.0/LICENSE
